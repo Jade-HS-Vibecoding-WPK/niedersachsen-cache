@@ -4,12 +4,12 @@ Diese Datei schreibt die GitHub Action bei jedem Bau neu (auch damit GitHub den 
 
 | | |
 |---|---|
-| Datenstand (OpenStreetMap) | 2026-11-17T21:24:30Z |
-| gebaut | 2026-11-19T08:32:54Z |
-| Größe der Seite | 879 MB in 39072 Dateien |
+| Datenstand (OpenStreetMap) | 2026-11-29T21:21:19Z |
+| gebaut | 2026-11-30T12:03:12Z |
+| Größe der Seite | 880 MB in 39072 Dateien |
 | Kacheln z15 / Groß-Ebene z12 / Routen z12 | 37520 / 774 / 774 |
-| Bauzeit | 11 min |
-| Action-Lauf | https://github.com/Jade-HS-Vibecoding-WPK/niedersachsen-cache/actions/runs/44486386291 |
+| Bauzeit | 16 min |
+| Action-Lauf | https://github.com/Jade-HS-Vibecoding-WPK/niedersachsen-cache/actions/runs/46411838778 |
 
 | Stadt | Fläche Stadt | mit 3-km-Rand | Kacheln |
 |---|---:|---:|---:|
@@ -26,7 +26,7 @@ Diese Datei schreibt die GitHub Action bei jedem Bau neu (auch damit GitHub den 
 
 ## Umland Oldenburg: 134 Gemeinden über 5.000 Einwohner
 
-Nach Entfernung von Oldenburg aufgenommen, bis die Daten das Budget von 880 MB erreichen (genutzt: 878.5 MB). Rand je Gemeinde ca. 1 km. Als Erste nicht mehr drin: Himmelpforten (+2.5 MB), dazu 135 weitere.
+Nach Entfernung von Oldenburg aufgenommen, bis die Daten das Budget von 880 MB erreichen (genutzt: 879.6 MB). Rand je Gemeinde ca. 1 km. Als Erste nicht mehr drin: Himmelpforten (+2.5 MB), dazu 135 weitere.
 
 | Gemeinde | km von Oldenburg | Einwohner | Fläche | zusätzliche MB |
 |---|---:|---:|---:|---:|
@@ -41,7 +41,7 @@ Nach Entfernung von Oldenburg aufgenommen, bis die Daten das Budget von 880 MB e
 | Elsfleth | 20 | 8.921 | 115 km² | 3.2 |
 | Großenkneten | 22 | 15.528 | 176 km² | 7.5 |
 | Jade | 22 | 5.955 | 94 km² | 2.7 |
-| Westerstede | 23 | 23.956 | 179 km² | 7.8 |
+| Westerstede | 23 | 23.956 | 179 km² | 7.9 |
 | Bösel | 23 | 8.987 | 100 km² | 2.9 |
 | Garrel | 24 | 15.407 | 113 km² | 2.9 |
 | Ganderkesee | 25 | 31.564 | 138 km² | 2.6 |
@@ -60,14 +60,14 @@ Nach Entfernung von Oldenburg aufgenommen, bis die Daten das Budget von 880 MB e
 | Zetel | 35 | 12.349 | 81 km² | 2.3 |
 | Saterland | 35 | 14.340 | 124 km² | 4.0 |
 | Cloppenburg | 35 | 36.535 | 71 km² | 5.0 |
-| Visbek | 35 | 9.885 | 84 km² | 4.3 |
+| Visbek | 35 | 9.885 | 84 km² | 4.4 |
 | Uplengen | 36 | 12.030 | 149 km² | 3.9 |
 | Molbergen | 36 | 9.363 | 103 km² | 1.9 |
 | Ritterhude | 36 | 14.787 | 33 km² | 3.2 |
 | Emstek | 37 | 12.558 | 108 km² | 1.8 |
 | Hagen im Bremischen | 37 | 10.792 | 197 km² | 5.7 |
 | Cappeln | 37 | 7.534 | 76 km² | 1.7 |
-| Stuhr | 38 | 34.052 | 82 km² | 6.7 |
+| Stuhr | 38 | 34.052 | 82 km² | 6.8 |
 | Osterholz-Scharmbeck | 40 | 29.757 | 147 km² | 3.7 |
 | Ostrhauderfehn | 40 | 12.002 | 51 km² | 1.3 |
 | Sande | 42 | 8.629 | 45 km² | 0.3 |
@@ -75,7 +75,7 @@ Nach Entfernung von Oldenburg aufgenommen, bis die Daten das Budget von 880 MB e
 | Esterwegen | 42 | 5.387 | 50 km² | 1.5 |
 | Friedeburg | 42 | 10.203 | 164 km² | 5.3 |
 | Wiesmoor | 43 | 13.967 | 83 km² | 2.1 |
-| Nordenham | 43 | 25.759 | 88 km² | 6.6 |
+| Nordenham | 43 | 25.759 | 88 km² | 6.7 |
 | Rhauderfehn | 44 | 18.199 | 103 km² | 4.3 |
 | Bakum | 45 | 6.905 | 79 km² | 4.0 |
 | Hambergen | 45 | 5.576 | 30 km² | 0.4 |
@@ -120,7 +120,7 @@ Nach Entfernung von Oldenburg aufgenommen, bis die Daten das Budget von 880 MB e
 | Steinfeld | 62 | 10.425 | 60 km² | 2.2 |
 | Dörpen | 62 | 5.501 | 33 km² | 1.9 |
 | Holdorf | 62 | 7.546 | 55 km² | 2.4 |
-| Ottersberg | 63 | 13.255 | 99 km² | 3.4 |
+| Ottersberg | 63 | 13.255 | 99 km² | 3.5 |
 | Bruchhausen-Vilsen | 63 | 8.957 | 110 km² | 3.8 |
 | Bunde | 63 | 7.388 | 121 km² | 4.1 |
 | Geestland | 65 | 31.182 | 356 km² | 11.1 |
@@ -135,7 +135,7 @@ Nach Entfernung von Oldenburg aufgenommen, bis die Daten das Budget von 880 MB e
 | Neuenkirchen-Vörden | 70 | 8.857 | 91 km² | 3.0 |
 | Wagenfeld | 70 | 6.987 | 118 km² | 6.4 |
 | Ankum | 71 | 8.085 | 66 km² | 2.8 |
-| Emden | 72 | 49.009 | 112 km² | 9.3 |
+| Emden | 72 | 49.009 | 112 km² | 9.4 |
 | Bremervörde | 72 | 18.409 | 150 km² | 6.5 |
 | Verden (Aller) | 72 | 27.273 | 72 km² | 5.8 |
 | Zeven | 73 | 13.898 | 74 km² | 6.3 |
@@ -158,7 +158,7 @@ Nach Entfernung von Oldenburg aufgenommen, bis die Daten das Budget von 880 MB e
 | Cuxhaven | 87 | 49.545 | 162 km² | 9.2 |
 | Bohmte | 87 | 13.139 | 111 km² | 7.0 |
 | Otterndorf | 87 | 7.690 | 34 km² | 2.0 |
-| Nienburg/Weser | 87 | 32.644 | 64 km² | 7.7 |
+| Nienburg/Weser | 87 | 32.644 | 64 km² | 7.8 |
 | Sittensen | 87 | 6.264 | 18 km² | 3.7 |
 | Hemmoor | 87 | 8.754 | 45 km² | 5.2 |
 | Ahlerstedt | 87 | 5.452 | 62 km² | 3.4 |
