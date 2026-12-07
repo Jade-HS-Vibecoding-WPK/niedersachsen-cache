@@ -4,12 +4,12 @@ Diese Datei schreibt die GitHub Action bei jedem Bau neu (auch damit GitHub den 
 
 | | |
 |---|---|
-| Datenstand (OpenStreetMap) | 2026-11-29T21:21:19Z |
-| gebaut | 2026-11-30T12:03:12Z |
+| Datenstand (OpenStreetMap) | 2026-12-06T21:21:20Z |
+| gebaut | 2026-12-07T12:05:33Z |
 | Größe der Seite | 880 MB in 39072 Dateien |
 | Kacheln z15 / Groß-Ebene z12 / Routen z12 | 37520 / 774 / 774 |
-| Bauzeit | 16 min |
-| Action-Lauf | https://github.com/Jade-HS-Vibecoding-WPK/niedersachsen-cache/actions/runs/46411838778 |
+| Bauzeit | 21 min |
+| Action-Lauf | https://github.com/Jade-HS-Vibecoding-WPK/niedersachsen-cache/actions/runs/47812290484 |
 
 | Stadt | Fläche Stadt | mit 3-km-Rand | Kacheln |
 |---|---:|---:|---:|
@@ -26,7 +26,7 @@ Diese Datei schreibt die GitHub Action bei jedem Bau neu (auch damit GitHub den 
 
 ## Umland Oldenburg: 134 Gemeinden über 5.000 Einwohner
 
-Nach Entfernung von Oldenburg aufgenommen, bis die Daten das Budget von 880 MB erreichen (genutzt: 879.6 MB). Rand je Gemeinde ca. 1 km. Als Erste nicht mehr drin: Himmelpforten (+2.5 MB), dazu 135 weitere.
+Nach Entfernung von Oldenburg aufgenommen, bis die Daten das Budget von 880 MB erreichen (genutzt: 879.2 MB). Rand je Gemeinde ca. 1 km. Als Erste nicht mehr drin: Himmelpforten (+2.5 MB), dazu 135 weitere.
 
 | Gemeinde | km von Oldenburg | Einwohner | Fläche | zusätzliche MB |
 |---|---:|---:|---:|---:|
@@ -45,7 +45,7 @@ Nach Entfernung von Oldenburg aufgenommen, bis die Daten das Budget von 880 MB e
 | Bösel | 23 | 8.987 | 100 km² | 2.9 |
 | Garrel | 24 | 15.407 | 113 km² | 2.9 |
 | Ganderkesee | 25 | 31.564 | 138 km² | 2.6 |
-| Dötlingen | 26 | 6.203 | 102 km² | 4.1 |
+| Dötlingen | 26 | 6.203 | 102 km² | 4.2 |
 | Ovelgönne | 26 | 5.446 | 124 km² | 2.2 |
 | Lemwerder | 27 | 6.980 | 36 km² | 2.3 |
 | Schwanewede | 27 | 19.918 | 133 km² | 7.0 |
@@ -96,7 +96,7 @@ Nach Entfernung von Oldenburg aufgenommen, bis die Daten das Budget von 880 MB e
 | Essen | 50 | 9.350 | 98 km² | 4.6 |
 | Grasberg | 51 | 7.672 | 56 km² | 1.1 |
 | Beverstedt | 52 | 13.335 | 198 km² | 4.1 |
-| Leer | 52 | 34.277 | 70 km² | 6.5 |
+| Leer | 52 | 34.277 | 70 km² | 6.6 |
 | Barnstorf | 52 | 6.757 | 52 km² | 1.7 |
 | Jever | 52 | 14.671 | 42 km² | 1.9 |
 | Schiffdorf | 53 | 14.597 | 114 km² | 5.1 |
