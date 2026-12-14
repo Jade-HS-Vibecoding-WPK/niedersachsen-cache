@@ -4,12 +4,12 @@ Diese Datei schreibt die GitHub Action bei jedem Bau neu (auch damit GitHub den 
 
 | | |
 |---|---|
-| Datenstand (OpenStreetMap) | 2026-12-06T21:21:20Z |
-| gebaut | 2026-12-07T12:05:33Z |
-| Größe der Seite | 880 MB in 39072 Dateien |
+| Datenstand (OpenStreetMap) | 2026-12-13T21:20:59Z |
+| gebaut | 2026-12-14T18:10:43Z |
+| Größe der Seite | 881 MB in 39072 Dateien |
 | Kacheln z15 / Groß-Ebene z12 / Routen z12 | 37520 / 774 / 774 |
-| Bauzeit | 21 min |
-| Action-Lauf | https://github.com/Jade-HS-Vibecoding-WPK/niedersachsen-cache/actions/runs/47812290484 |
+| Bauzeit | 20 min |
+| Action-Lauf | https://github.com/Jade-HS-Vibecoding-WPK/niedersachsen-cache/actions/runs/49348885292 |
 
 | Stadt | Fläche Stadt | mit 3-km-Rand | Kacheln |
 |---|---:|---:|---:|
@@ -26,13 +26,13 @@ Diese Datei schreibt die GitHub Action bei jedem Bau neu (auch damit GitHub den 
 
 ## Umland Oldenburg: 134 Gemeinden über 5.000 Einwohner
 
-Nach Entfernung von Oldenburg aufgenommen, bis die Daten das Budget von 880 MB erreichen (genutzt: 879.2 MB). Rand je Gemeinde ca. 1 km. Als Erste nicht mehr drin: Himmelpforten (+2.5 MB), dazu 135 weitere.
+Nach Entfernung von Oldenburg aufgenommen, bis die Daten das Budget von 880 MB erreichen (genutzt: 879.9 MB). Rand je Gemeinde ca. 1 km. Als Erste nicht mehr drin: Himmelpforten (+2.5 MB), dazu 135 weitere.
 
 | Gemeinde | km von Oldenburg | Einwohner | Fläche | zusätzliche MB |
 |---|---:|---:|---:|---:|
 | Wardenburg | 9 | 16.585 | 119 km² | 3.8 |
 | Rastede | 12 | 22.936 | 123 km² | 6.4 |
-| Wiefelstede | 14 | 16.538 | 107 km² | 4.0 |
+| Wiefelstede | 14 | 16.538 | 107 km² | 4.1 |
 | Bad Zwischenahn | 14 | 29.613 | 130 km² | 5.6 |
 | Edewecht | 16 | 22.389 | 114 km² | 2.3 |
 | Hatten | 17 | 14.198 | 104 km² | 4.5 |
@@ -92,7 +92,7 @@ Nach Entfernung von Oldenburg aufgenommen, bis die Daten das Budget von 880 MB e
 | Werlte | 48 | 10.319 | 64 km² | 4.6 |
 | Worpswede | 48 | 9.818 | 76 km² | 1.5 |
 | Großefehn | 50 | 13.955 | 127 km² | 5.7 |
-| Westoverledingen | 50 | 21.119 | 112 km² | 8.5 |
+| Westoverledingen | 50 | 21.119 | 112 km² | 8.6 |
 | Essen | 50 | 9.350 | 98 km² | 4.6 |
 | Grasberg | 51 | 7.672 | 56 km² | 1.1 |
 | Beverstedt | 52 | 13.335 | 198 km² | 4.1 |
@@ -102,7 +102,7 @@ Nach Entfernung von Oldenburg aufgenommen, bis die Daten das Budget von 880 MB e
 | Schiffdorf | 53 | 14.597 | 114 km² | 5.1 |
 | Lohne | 53 | 28.114 | 91 km² | 5.0 |
 | Dinklage | 54 | 13.547 | 73 km² | 2.6 |
-| Oyten | 54 | 16.509 | 63 km² | 9.7 |
+| Oyten | 54 | 16.509 | 63 km² | 9.8 |
 | Quakenbrück | 55 | 14.088 | 18 km² | 0.7 |
 | Löningen | 55 | 14.333 | 144 km² | 5.0 |
 | Papenburg | 55 | 36.972 | 118 km² | 5.5 |
@@ -144,19 +144,19 @@ Nach Entfernung von Oldenburg aufgenommen, bis die Daten das Budget von 880 MB e
 | Großheide | 75 | 8.332 | 69 km² | 3.5 |
 | Dörverden | 76 | 8.584 | 83 km² | 4.7 |
 | Wurster Nordseeküste | 76 | 17.451 | 182 km² | 6.4 |
-| Haren | 76 | 24.175 | 209 km² | 9.4 |
-| Kirchlinteln | 77 | 10.089 | 175 km² | 3.4 |
+| Haren | 76 | 24.175 | 209 km² | 9.5 |
+| Kirchlinteln | 77 | 10.089 | 175 km² | 3.5 |
 | Fürstenau | 79 | 9.415 | 79 km² | 4.3 |
 | Meppen | 80 | 36.984 | 188 km² | 5.1 |
 | Rotenburg | 80 | 23.211 | 99 km² | 4.6 |
 | Hage | 80 | 6.531 | 17 km² | 1.1 |
 | Krummhörn | 82 | 11.354 | 159 km² | 5.3 |
-| Bramsche | 83 | 27.864 | 183 km² | 7.6 |
-| Steyerberg | 84 | 5.140 | 102 km² | 7.1 |
+| Bramsche | 83 | 27.864 | 183 km² | 7.7 |
+| Steyerberg | 84 | 5.140 | 102 km² | 7.2 |
 | Norden | 84 | 24.978 | 106 km² | 6.0 |
 | Scheeßel | 85 | 12.709 | 150 km² | 5.2 |
 | Cuxhaven | 87 | 49.545 | 162 km² | 9.2 |
-| Bohmte | 87 | 13.139 | 111 km² | 7.0 |
+| Bohmte | 87 | 13.139 | 111 km² | 7.1 |
 | Otterndorf | 87 | 7.690 | 34 km² | 2.0 |
 | Nienburg/Weser | 87 | 32.644 | 64 km² | 7.8 |
 | Sittensen | 87 | 6.264 | 18 km² | 3.7 |
