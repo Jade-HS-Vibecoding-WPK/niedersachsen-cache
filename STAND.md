@@ -4,12 +4,12 @@ Diese Datei schreibt die GitHub Action bei jedem Bau neu (auch damit GitHub den 
 
 | | |
 |---|---|
-| Datenstand (OpenStreetMap) | 2026-12-13T21:20:59Z |
-| gebaut | 2026-12-14T18:10:43Z |
+| Datenstand (OpenStreetMap) | 2026-12-20T21:21:20Z |
+| gebaut | 2026-12-21T09:25:27Z |
 | Größe der Seite | 881 MB in 39072 Dateien |
 | Kacheln z15 / Groß-Ebene z12 / Routen z12 | 37520 / 774 / 774 |
 | Bauzeit | 20 min |
-| Action-Lauf | https://github.com/Jade-HS-Vibecoding-WPK/niedersachsen-cache/actions/runs/49348885292 |
+| Action-Lauf | https://github.com/Jade-HS-Vibecoding-WPK/niedersachsen-cache/actions/runs/50765306612 |
 
 | Stadt | Fläche Stadt | mit 3-km-Rand | Kacheln |
 |---|---:|---:|---:|
@@ -37,7 +37,7 @@ Nach Entfernung von Oldenburg aufgenommen, bis die Daten das Budget von 880 MB e
 | Edewecht | 16 | 22.389 | 114 km² | 2.3 |
 | Hatten | 17 | 14.198 | 104 km² | 4.5 |
 | Hude | 17 | 15.842 | 125 km² | 4.0 |
-| Berne | 18 | 7.075 | 85 km² | 6.4 |
+| Berne | 18 | 7.075 | 85 km² | 6.3 |
 | Elsfleth | 20 | 8.921 | 115 km² | 3.2 |
 | Großenkneten | 22 | 15.528 | 176 km² | 7.5 |
 | Jade | 22 | 5.955 | 94 km² | 2.7 |
@@ -45,7 +45,7 @@ Nach Entfernung von Oldenburg aufgenommen, bis die Daten das Budget von 880 MB e
 | Bösel | 23 | 8.987 | 100 km² | 2.9 |
 | Garrel | 24 | 15.407 | 113 km² | 2.9 |
 | Ganderkesee | 25 | 31.564 | 138 km² | 2.6 |
-| Dötlingen | 26 | 6.203 | 102 km² | 4.2 |
+| Dötlingen | 26 | 6.203 | 102 km² | 4.3 |
 | Ovelgönne | 26 | 5.446 | 124 km² | 2.2 |
 | Lemwerder | 27 | 6.980 | 36 km² | 2.3 |
 | Schwanewede | 27 | 19.918 | 133 km² | 7.0 |
@@ -67,7 +67,7 @@ Nach Entfernung von Oldenburg aufgenommen, bis die Daten das Budget von 880 MB e
 | Emstek | 37 | 12.558 | 108 km² | 1.8 |
 | Hagen im Bremischen | 37 | 10.792 | 197 km² | 5.7 |
 | Cappeln | 37 | 7.534 | 76 km² | 1.7 |
-| Stuhr | 38 | 34.052 | 82 km² | 6.8 |
+| Stuhr | 38 | 34.052 | 82 km² | 6.7 |
 | Osterholz-Scharmbeck | 40 | 29.757 | 147 km² | 3.7 |
 | Ostrhauderfehn | 40 | 12.002 | 51 km² | 1.3 |
 | Sande | 42 | 8.629 | 45 km² | 0.3 |
@@ -79,13 +79,13 @@ Nach Entfernung von Oldenburg aufgenommen, bis die Daten das Budget von 880 MB e
 | Rhauderfehn | 44 | 18.199 | 103 km² | 4.3 |
 | Bakum | 45 | 6.905 | 79 km² | 4.0 |
 | Hambergen | 45 | 5.576 | 30 km² | 0.4 |
-| Lastrup | 45 | 7.749 | 86 km² | 3.8 |
+| Lastrup | 45 | 7.749 | 86 km² | 3.9 |
 | Butjadingen | 46 | 6.048 | 129 km² | 4.3 |
 | Vechta | 46 | 33.768 | 88 km² | 3.5 |
 | Lilienthal | 46 | 20.148 | 72 km² | 6.4 |
 | Loxstedt | 46 | 15.988 | 142 km² | 5.7 |
 | Schortens | 47 | 21.001 | 69 km² | 1.9 |
-| Weyhe | 47 | 31.004 | 60 km² | 7.2 |
+| Weyhe | 47 | 31.004 | 60 km² | 7.1 |
 | Bassum | 47 | 16.617 | 169 km² | 8.0 |
 | Syke | 48 | 25.301 | 128 km² | 2.6 |
 | Twistringen | 48 | 13.166 | 114 km² | 2.7 |
@@ -102,7 +102,7 @@ Nach Entfernung von Oldenburg aufgenommen, bis die Daten das Budget von 880 MB e
 | Schiffdorf | 53 | 14.597 | 114 km² | 5.1 |
 | Lohne | 53 | 28.114 | 91 km² | 5.0 |
 | Dinklage | 54 | 13.547 | 73 km² | 2.6 |
-| Oyten | 54 | 16.509 | 63 km² | 9.8 |
+| Oyten | 54 | 16.509 | 63 km² | 9.7 |
 | Quakenbrück | 55 | 14.088 | 18 km² | 0.7 |
 | Löningen | 55 | 14.333 | 144 km² | 5.0 |
 | Papenburg | 55 | 36.972 | 118 km² | 5.5 |
