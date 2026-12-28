@@ -4,12 +4,12 @@ Diese Datei schreibt die GitHub Action bei jedem Bau neu (auch damit GitHub den 
 
 | | |
 |---|---|
-| Datenstand (OpenStreetMap) | 2026-12-20T21:21:20Z |
-| gebaut | 2026-12-21T09:25:27Z |
-| Größe der Seite | 881 MB in 39072 Dateien |
-| Kacheln z15 / Groß-Ebene z12 / Routen z12 | 37520 / 774 / 774 |
-| Bauzeit | 20 min |
-| Action-Lauf | https://github.com/Jade-HS-Vibecoding-WPK/niedersachsen-cache/actions/runs/50765306612 |
+| Datenstand (OpenStreetMap) | 2026-12-27T21:21:36Z |
+| gebaut | 2026-12-28T10:10:11Z |
+| Größe der Seite | 880 MB in 38940 Dateien |
+| Kacheln z15 / Groß-Ebene z12 / Routen z12 | 37388 / 774 / 774 |
+| Bauzeit | 15 min |
+| Action-Lauf | https://github.com/Jade-HS-Vibecoding-WPK/niedersachsen-cache/actions/runs/52270189654 |
 
 | Stadt | Fläche Stadt | mit 3-km-Rand | Kacheln |
 |---|---:|---:|---:|
@@ -24,9 +24,9 @@ Diese Datei schreibt die GitHub Action bei jedem Bau neu (auch damit GitHub den 
 | Wilhelmshaven *(Zusatz)* | 107 km² | 271 km² | 564 |
 | Delmenhorst *(Zusatz)* | 62 km² | 206 km² | 431 |
 
-## Umland Oldenburg: 134 Gemeinden über 5.000 Einwohner
+## Umland Oldenburg: 133 Gemeinden über 5.000 Einwohner
 
-Nach Entfernung von Oldenburg aufgenommen, bis die Daten das Budget von 880 MB erreichen (genutzt: 879.9 MB). Rand je Gemeinde ca. 1 km. Als Erste nicht mehr drin: Himmelpforten (+2.5 MB), dazu 135 weitere.
+Nach Entfernung von Oldenburg aufgenommen, bis die Daten das Budget von 880 MB erreichen (genutzt: 879.5 MB). Rand je Gemeinde ca. 1 km. Als Erste nicht mehr drin: Ostercappeln (+0.9 MB), dazu 136 weitere.
 
 | Gemeinde | km von Oldenburg | Einwohner | Fläche | zusätzliche MB |
 |---|---:|---:|---:|---:|
@@ -88,7 +88,7 @@ Nach Entfernung von Oldenburg aufgenommen, bis die Daten das Budget von 880 MB e
 | Weyhe | 47 | 31.004 | 60 km² | 7.1 |
 | Bassum | 47 | 16.617 | 169 km² | 8.0 |
 | Syke | 48 | 25.301 | 128 km² | 2.6 |
-| Twistringen | 48 | 13.166 | 114 km² | 2.7 |
+| Twistringen | 48 | 13.166 | 114 km² | 2.8 |
 | Werlte | 48 | 10.319 | 64 km² | 4.6 |
 | Worpswede | 48 | 9.818 | 76 km² | 1.5 |
 | Großefehn | 50 | 13.955 | 127 km² | 5.7 |
@@ -107,7 +107,7 @@ Nach Entfernung von Oldenburg aufgenommen, bis die Daten das Budget von 880 MB e
 | Löningen | 55 | 14.333 | 144 km² | 5.0 |
 | Papenburg | 55 | 36.972 | 118 km² | 5.5 |
 | Wittmund | 56 | 19.951 | 210 km² | 9.5 |
-| Moormerland | 56 | 23.357 | 122 km² | 7.7 |
+| Moormerland | 56 | 23.357 | 122 km² | 7.8 |
 | Achim | 57 | 32.913 | 68 km² | 5.0 |
 | Sögel | 57 | 7.895 | 55 km² | 2.0 |
 | Weener | 57 | 15.243 | 81 km² | 3.2 |
@@ -146,7 +146,7 @@ Nach Entfernung von Oldenburg aufgenommen, bis die Daten das Budget von 880 MB e
 | Wurster Nordseeküste | 76 | 17.451 | 182 km² | 6.4 |
 | Haren | 76 | 24.175 | 209 km² | 9.5 |
 | Kirchlinteln | 77 | 10.089 | 175 km² | 3.5 |
-| Fürstenau | 79 | 9.415 | 79 km² | 4.3 |
+| Fürstenau | 79 | 9.415 | 79 km² | 4.4 |
 | Meppen | 80 | 36.984 | 188 km² | 5.1 |
 | Rotenburg | 80 | 23.211 | 99 km² | 4.6 |
 | Hage | 80 | 6.531 | 17 km² | 1.1 |
@@ -163,6 +163,5 @@ Nach Entfernung von Oldenburg aufgenommen, bis die Daten das Budget von 880 MB e
 | Hemmoor | 87 | 8.754 | 45 km² | 5.2 |
 | Ahlerstedt | 87 | 5.452 | 62 km² | 3.4 |
 | Geeste | 88 | 12.554 | 133 km² | 5.4 |
-| Ostercappeln | 89 | 9.738 | 100 km² | 0.9 |
 
 Daten: © OpenStreetMap-Mitwirkende, ODbL
